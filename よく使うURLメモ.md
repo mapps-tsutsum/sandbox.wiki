@@ -25,16 +25,16 @@ http://local-api.otonari.love/manager-app/#
 https://otonari-api-pr-99999.herokuapp.com/admin/#/
 
 ## ambassador
-#### 商用環境
+商用環境<br>
 https://api.otonari.love/ambassador/#form
 
-#### 検証（beta）
+検証（beta）<br>
 https://otonari-api.herokuapp.com/ambassador/#form
 
-#### ローカル
+ローカル<br>
 http://local-api.otonari.love/ambassador/#form
 
-### アンバサダーマネージャー
+## アンバサダーマネージャー
 商用環境<br>
 https://api.otonari.love/manager-app/#/auth
 
