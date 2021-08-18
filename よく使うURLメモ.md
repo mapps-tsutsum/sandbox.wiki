@@ -1,50 +1,50 @@
 
-otonari admin
-商用環境
+### otonari admin
+## 商用環境
 https://api.otonari.love/admin/#/
 
 https://api.otonari.love/ambassador-app/#/auth
 
 https://api.otonari.love/manager-app/#
 
-検証（beta）
+## 検証（beta）
 https://otonari-api.herokuapp.com/admin/#/
 
 https://otonari-api.herokuapp.com/ambassador-app/#/auth
 
 https://otonari-api.herokuapp.com/manager-app/#
 
-ローカル
+## ローカル
 http://local-admin.otonari.love/admin/#/
 
 http://local-api.otonari.love/ambassador-app/#
 
 http://local-api.otonari.love/manager-app/#
 
-Pull
+## Pull
 https://otonari-api-pr-99999.herokuapp.com/admin/#/
 
-ambassador
-商用環境
+## ambassador
+#### 商用環境
 https://api.otonari.love/ambassador/#form
 
-検証（beta）
+#### 検証（beta）
 https://otonari-api.herokuapp.com/ambassador/#form
 
-ローカル
+#### ローカル
 http://local-api.otonari.love/ambassador/#form
 
-アンバサダーマネージャー
-商用環境
+#### アンバサダーマネージャー
+## 商用環境
 https://api.otonari.love/manager-app/#/auth
 
-検証（beta）
+#### 検証（beta）
 https://otonari-api.herokuapp.com/manager-app/#/auth
 
-swagger
+##　swagger
 https://editor.swagger.io/#/
 
-商用環境
+####　商用環境
 https://api.otonari.love/htdocs/swagger-ui/#/
 https://api.otonari.love/htdocs/redoc/#
 
