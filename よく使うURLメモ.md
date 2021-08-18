@@ -34,11 +34,11 @@ https://otonari-api.herokuapp.com/ambassador/#form
 #### ローカル
 http://local-api.otonari.love/ambassador/#form
 
-#### アンバサダーマネージャー
-## 商用環境
+### アンバサダーマネージャー
+商用環境<br>
 https://api.otonari.love/manager-app/#/auth
 
-#### 検証（beta）
+検証（beta）<br>
 https://otonari-api.herokuapp.com/manager-app/#/auth
 
 ## swagger
@@ -99,8 +99,8 @@ https://myaccount.google.com/payments-and-subscriptions
 開発カード<br>
 https://github.com/MarketingApplications/otonari/projects/25#card-42582350
 
-スプレットシート<br>
-otonari dev admin seeder
+## スプレットシート
+otonari dev admin seeder<br>
 https://docs.google.com/spreadsheets/d/1RVowUFixcidMpuIUJ1gJpZ-ZX59FcyY4Zh1rxm3uR0Q
 
 報酬振り込み<br>
