@@ -45,19 +45,19 @@ https://otonari-api.herokuapp.com/manager-app/#/auth
 https://editor.swagger.io/#/
 
 商用環境<br>
-https://api.otonari.love/htdocs/swagger-ui/#/
+https://api.otonari.love/htdocs/swagger-ui/#/<br>
 https://api.otonari.love/htdocs/redoc/#
 
 検証（beta）<br>
-https://otonari-api.herokuapp.com/htdocs/swagger-ui/#/
+https://otonari-api.herokuapp.com/htdocs/swagger-ui/#/<br>
 https://otonari-api.herokuapp.com/htdocs/redoc/#
 
 Pull<br>
-https://otonari-api-pr-9999.herokuapp.com/htdocs/swagger-ui/#/
+https://otonari-api-pr-9999.herokuapp.com/htdocs/swagger-ui/#/<br>
 https://otonari-api-pr-9999.herokuapp.com/htdocs/redoc/#/
 
 ローカル<br>
-http://local-api.otonari.love/htdocs/swagger-ui/#/
+http://local-api.otonari.love/htdocs/swagger-ui/#/<br>
 http://local-api.otonari.love/htdocs/redoc/#
 
 ## その他サービス
