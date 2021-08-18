@@ -94,7 +94,7 @@ https://hq1.appsflyer.com/apps/myapps
 グーグル広告(otonari@mkt-apps.com)<br>
 https://myaccount.google.com/payments-and-subscriptions
 
-グーグル広告
+グーグル広告<br>
 https://ads.google.com/aw/overview?ocid=382245824&euid=374918101&__u=4088272749&uscid=382245824&__c=2591024576&authuser=1&hl=ja&utm_medium=email&utm_campaign=20075713&subid=JP-ja-fm-g-aw-a-appdev_fm_4%21o2<br>
 
 開発カード<br>
