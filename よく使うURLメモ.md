@@ -41,68 +41,68 @@ https://api.otonari.love/manager-app/#/auth
 #### 検証（beta）
 https://otonari-api.herokuapp.com/manager-app/#/auth
 
-##　swagger
+## swagger
 https://editor.swagger.io/#/
 
-####　商用環境
+商用環境<br>
 https://api.otonari.love/htdocs/swagger-ui/#/
 https://api.otonari.love/htdocs/redoc/#
 
-検証（beta）
+検証（beta）<br>
 https://otonari-api.herokuapp.com/htdocs/swagger-ui/#/
 https://otonari-api.herokuapp.com/htdocs/redoc/#
 
-Pull
+Pull<br>
 https://otonari-api-pr-9999.herokuapp.com/htdocs/swagger-ui/#/
 https://otonari-api-pr-9999.herokuapp.com/htdocs/redoc/#/
 
-ローカル
+ローカル<br>
 http://local-api.otonari.love/htdocs/swagger-ui/#/
 http://local-api.otonari.love/htdocs/redoc/#
 
-その他サービス
-firebase
+## その他サービス
+firebase<br>
 https://console.firebase.google.com/u/0/
 
-aws
+aws<br>
 https://ap-northeast-1.console.aws.amazon.com/console/home
 
-heroku
+heroku<br>
 https://dashboard.heroku.com/apps
 
-apple
+apple<br>
 https://appstoreconnect.apple.com/
 
-google
+google<br>
 https://console.cloud.google.com/home/dashboard
 
-(mapps.app.play@gmail.com)
+(mapps.app.play@gmail.com)<br>
 https://play.google.com/console/u/0/developers/5512283165611096019/app-list
 
-zeplin
+zeplin<br>
 https://app.zeplin.io/projects
 
-redash
+redash<br>
 https://otonari-view.herokuapp.com/dashboard
 
-aossms(otonari@mkt-apps.com)
+aossms(otonari@mkt-apps.com)<br>
 https://qpd.aossms.com/aossmsqpd/admin/dashboard.do
 
-AppsFlyer(otonari@mkt-apps.com)
+AppsFlyer(otonari@mkt-apps.com)<br>
 https://hq1.appsflyer.com/apps/myapps
 
-グーグル広告(otonari@mkt-apps.com)
+グーグル広告(otonari@mkt-apps.com)<br>
 https://myaccount.google.com/payments-and-subscriptions
 
 グーグル広告
 
-開発カード
+開発カード<br>
 https://github.com/MarketingApplications/otonari/projects/25#card-42582350
 
-スプレットシート
+スプレットシート<br>
 otonari dev admin seeder
 https://docs.google.com/spreadsheets/d/1RVowUFixcidMpuIUJ1gJpZ-ZX59FcyY4Zh1rxm3uR0Q
 
-報酬振り込み
+報酬振り込み<br>
 https://docs.google.com/spreadsheets/d/100Ak1baxOIgD8ZaDo-YkD2C3ViSUFPYT-DGmBrU2M3A
 
