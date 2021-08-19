@@ -18,7 +18,7 @@ https://otonari-api.herokuapp.com/ambassador-app/#/auth
 https://otonari-api.herokuapp.com/manager-app/#
 
 ### ローカル
-http://local-api.otonari.love/admin/#/
+http://local-admin.otonari.love/admin/#/
 
 http://local-api.otonari.love/ambassador-app/#
 
