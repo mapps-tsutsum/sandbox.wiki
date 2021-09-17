@@ -77,7 +77,8 @@ apple<br>
 https://appstoreconnect.apple.com/
 
 google<br>
-https://console.cloud.google.com/home/dashboard
+https://console.cloud.google.com/home/dashboard<br>
+https://play.google.com/console/u/0/developers/5512283165611096019/app-list
 
 (mapps.app.play@gmail.com)<br>
 https://play.google.com/console/u/0/developers/5512283165611096019/app-list
