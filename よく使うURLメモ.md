@@ -33,6 +33,7 @@ https://api.otonari.love/ambassador/#form
 
 検証（beta）<br>
 https://otonari-api.herokuapp.com/ambassador/#form
+https://otonari-dev-3b0ef.web.app/ambassador/about.html?r=F4156303B9BF312F
 
 ローカル<br>
 http://local-api.otonari.love/ambassador/#form
