@@ -32,7 +32,7 @@ https://otonari-api-pr-99999.herokuapp.com/admin/#/
 https://api.otonari.love/ambassador/#form
 
 検証（beta）<br>
-https://otonari-api.herokuapp.com/ambassador/#form
+https://otonari-api.herokuapp.com/ambassador/#form<br>
 https://otonari-dev-3b0ef.web.app/ambassador/about.html?r=F4156303B9BF312F
 
 ローカル<br>
