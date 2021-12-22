@@ -101,6 +101,9 @@ https://myaccount.google.com/payments-and-subscriptions
 グーグル広告<br>
 https://ads.google.com/aw/overview?ocid=382245824&euid=374918101&__u=4088272749&uscid=382245824&__c=2591024576&authuser=1&hl=ja&utm_medium=email&utm_campaign=20075713&subid=JP-ja-fm-g-aw-a-appdev_fm_4%21o2<br>
 
+newrelic<br>
+https://one.newrelic.com/launcher/dashboards.launcher?platform[accountId]=3251955&platform[$isFallbackTimeRange]=false&pane=eyJuZXJkbGV0SWQiOiJkYXNoYm9hcmRzLmRldGFpbCIsInVzZURlZmF1bHRUaW1lUmFuZ2UiOmZhbHNlLCJzZWxlY3RlZFBhZ2UiOiJNekkxTVRrMU5YeFdTVnA4UkVGVFNFSlBRVkpFZkRJMU9USTNNekEiLCJpc1RlbXBsYXRlRW1wdHkiOmZhbHNlLCJlbnRpdHlHdWlkIjoiTXpJMU1UazFOWHhXU1ZwOFJFRlRTRUpQUVZKRWZHUmhPak01TWprd013In0=&state=6483ee36-4bca-8c43-fbc1-cb9c1459dfbf
+
 開発カード<br>
 https://github.com/MarketingApplications/otonari/projects/25#card-42582350
 
