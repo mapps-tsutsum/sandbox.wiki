@@ -114,3 +114,5 @@ https://docs.google.com/spreadsheets/d/1RVowUFixcidMpuIUJ1gJpZ-ZX59FcyY4Zh1rxm3u
 報酬振り込み<br>
 https://docs.google.com/spreadsheets/d/100Ak1baxOIgD8ZaDo-YkD2C3ViSUFPYT-DGmBrU2M3A
 
+岩崎ダッシュボード<br>
+https://github.com/orgs/MarketingApplications/projects/2/views/4?visibleFields=%5B%22Title%22%2C%22Assignees%22%2C%22Status%22%2C%22Labels%22%5D
