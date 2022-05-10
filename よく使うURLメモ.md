@@ -92,6 +92,9 @@ https://otonari-view.herokuapp.com/dashboard
 aossms(otonari@mkt-apps.com)<br>
 https://qpd.aossms.com/aossmsqpd/admin/dashboard.do
 
+smslink(otonari@mkt-apps.com)<br>
+https://smslink.jp/customer/deliveries
+
 AppsFlyer(otonari@mkt-apps.com)<br>
 https://hq1.appsflyer.com/apps/myapps
 
@@ -124,3 +127,6 @@ https://github.com/orgs/MarketingApplications/projects/2/views/4?visibleFields=%
 
 wework<br>
 ![image](https://user-images.githubusercontent.com/14343862/157349771-5e0d9c57-7b80-4d20-8ec3-31ac1da81a02.png)
+
+アカウント一覧<br>
+https://docs.google.com/spreadsheets/d/1lPmC5bR93MJdsi6Y3tngdmxTcTxNjimI2RH0bOopKEU/edit#gid=0
