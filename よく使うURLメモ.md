@@ -124,9 +124,12 @@ https://docs.google.com/spreadsheets/d/100Ak1baxOIgD8ZaDo-YkD2C3ViSUFPYT-DGmBrU2
 岩崎ダッシュボード<br>
 https://github.com/orgs/MarketingApplications/projects/2/views/4?visibleFields=%5B%22Title%22%2C%22Assignees%22%2C%22Status%22%2C%22Labels%22%5D
 
+アカウント一覧<br>
+https://docs.google.com/spreadsheets/d/1lPmC5bR93MJdsi6Y3tngdmxTcTxNjimI2RH0bOopKEU/edit#gid=0
+
+metaベース<br>
+https://meta.otonari.love/collection/root
 
 wework<br>
 ![image](https://user-images.githubusercontent.com/14343862/157349771-5e0d9c57-7b80-4d20-8ec3-31ac1da81a02.png)
 
-アカウント一覧<br>
-https://docs.google.com/spreadsheets/d/1lPmC5bR93MJdsi6Y3tngdmxTcTxNjimI2RH0bOopKEU/edit#gid=0
