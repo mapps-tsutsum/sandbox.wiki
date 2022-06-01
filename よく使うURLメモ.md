@@ -92,7 +92,7 @@ https://otonari-view.herokuapp.com/dashboard
 aossms(otonari@mkt-apps.com)<br>
 https://qpd.aossms.com/aossmsqpd/admin/dashboard.do
 
-smslink(otonari@mkt-apps.com
+smslink(otonari@mkt-apps.com)<br>
 https://smslink.jp/
 
 smslink(otonari@mkt-apps.com)<br>
