@@ -135,6 +135,9 @@ https://meta.otonari.love/collection/root
 <br>
 https://meta.otonari.love/dashboard/117
 
+stripe<br>
+https://dashboard.stripe.com/test/dashboard
+
 wework<br>
 ![image](https://user-images.githubusercontent.com/14343862/157349771-5e0d9c57-7b80-4d20-8ec3-31ac1da81a02.png)
 
