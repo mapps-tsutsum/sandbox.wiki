@@ -98,6 +98,9 @@ https://smslink.jp/
 smslink(otonari@mkt-apps.com)<br>
 https://smslink.jp/customer/deliveries
 
+stripe<br>
+https://dashboard.stripe.com/dashboard
+
 AppsFlyer(otonari@mkt-apps.com)<br>
 https://hq1.appsflyer.com/apps/myapps
 
