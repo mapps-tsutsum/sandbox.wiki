@@ -23,4 +23,24 @@ docker-compose.yml
       networks:
         - backend
 ```
- platform: linux/x86_64
+
+## platform: linux/x86_64
+
+M1Mac環境でDockerのMySQLを動かす
+https://qiita.com/toyoyuto618/items/f225e1b2ab22ca5adf33
+
+⇩こういうエラーが出る。
+```
+failed to solve: mysql:5.7.35: no match for platform in manifest sha256:b8814059bbd9c80b78fe4b2b0b70cd70fe3772b3c5d8ee1edfa46791db3224f9: not found
+```
+
+上記記事のこれを採用する。
+```
+version: "3"
+services:
+  db:
+    image: mysql:8.0
+    platform: linux/x86_64
+(省略)
+
+```
